@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Scanalis Sécurité & Conformité des Infrastructures IA | France</title>
-<meta name="description" content="Scanalis audite ce que vos outils de sécurité ne voient pas : mémoire GPU/VRAM, supply chain IA, identités non-humaines, intégrité des modèles, robustesse sémantique. 5 briques d'audit. Rapports SHA-256 scellés. AI Act · DORA · NIS2 · CRA.">
+<title>Scanalis | Preuve technique de non-rémanence des données en mémoire des IA</title>
+<meta name="description" content="Scanalis vérifie dans la mémoire des systèmes IA que les données ont réellement disparu et que ce qui devait être anonymisé l'est. Verdict binaire, rapport scellé SHA-256. Vannes, France.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230B1220'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia' font-size='18' font-weight='bold' fill='%2300C4A7'>S</text></svg>">
@@ -132,11 +132,9 @@ h1{animation:fadeUp .5s .1s ease both}
     <div class="nav-right">
       <ul class="nav-links">
         <li><a href="#probleme">Le problème</a></li>
-        <li><a href="#briques">Les 5 briques</a></li>
-        <li><a href="#preuves">Références</a></li>
+        <li><a href="#tests">Nos tests</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <a href="https://form.typeform.com/to/dvz2qACR" target="_blank" class="nav-cta">Diagnostic gratuit</a>
     </div>
   </div>
 </nav>
@@ -146,28 +144,29 @@ h1{animation:fadeUp .5s .1s ease both}
 <!-- HERO -->
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow">Fractional AI Security Officer &middot; 5 briques d'audit &middot; GPU/LLM &middot; France</div>
-    <h1>Vos outils de sécurité ont été conçus<br><em>avant que vos LLMs existent.</em></h1>
-    <p class="hero-sub">Une nouvelle architecture a émergé sous vos pieds. Les LLMs. Les GPU. Les agents IA. Elle rend structurellement vos outils aveugles sur 5 couches précises. Scanalis audite ce que personne ne regarde encore.</p>
+    <div class="eyebrow">Preuve technique &middot; Mémoire des IA &middot; France</div>
+    <h1>Votre IA dit qu'elle a oublié.<br><em>Prouvez-le.</em></h1>
+    <p class="hero-sub">Scanalis vérifie dans la mémoire de vos systèmes IA que les données ont réellement disparu, et que ce qui devait être anonymisé l'est. Un verdict binaire. Un rapport scellé.</p>
     <div class="hero-btns">
-      <a href="https://form.typeform.com/to/dvz2qACR" target="_blank" class="btn btn-dark">Obtenir mon diagnostic &rarr;</a>
-      <a href="#briques" class="btn-ghost">Voir les 5 briques d'audit</a>
+      <a href="#tests" class="btn-ghost">Voir nos tests</a>
     </div>
     <div class="verdicts">
-      <span class="vtag vtag-ok"><span class="vdot"></span>AMNESIA_CONFIRMED: effacement physique vérifié</span>
-      <span class="vtag vtag-fail"><span class="vdot"></span>AMNESIA_FAILED: résidus mémoire détectés</span>
+      <span class="vtag vtag-ok"><span class="vdot"></span>AMNESIA_CONFIRMED: effacement vérifié</span>
+      <span class="vtag vtag-fail"><span class="vdot"></span>AMNESIA_FAILED: résidus détectés</span>
+      <span class="vtag vtag-ok"><span class="vdot"></span>ANON_VERIFIED: anonymisation vérifiée</span>
+      <span class="vtag vtag-fail"><span class="vdot"></span>ANON_LEAK: donnée d'origine retrouvée</span>
     </div>
   </div>
 </section>
 
-<!-- STATS -->
+<!-- CHIFFRES -->
 <div class="stats">
   <div class="wrap">
     <div class="stats-g">
-      <div class="stat"><div class="stat-n">5</div><div class="stat-l">couches d'infrastructure auditées: GPU, supply chain, IAM, modèles, sémantique</div></div>
-      <div class="stat"><div class="stat-n">0</div><div class="stat-l">outil de sécurité classique couvre ces 5 couches par conception</div></div>
-      <div class="stat"><div class="stat-n">SHA-256</div><div class="stat-l">rapport scellé, vérifiable hors ligne par tout tiers</div></div>
-      <div class="stat"><div class="stat-n">48h</div><div class="stat-l">délai de livraison après réception du dump</div></div>
+      <div class="stat"><div class="stat-n">8</div><div class="stat-l">jetons-canaris injectés puis recherchés en mémoire</div></div>
+      <div class="stat"><div class="stat-n">0</div><div class="stat-l">agent installé, accès administrateur ou accès au code source</div></div>
+      <div class="stat"><div class="stat-n">SHA-256</div><div class="stat-l">rapport scellé et signé, vérifiable hors ligne par tout tiers</div></div>
+      <div class="stat"><div class="stat-n">1</div><div class="stat-l">experte qui scanne et qui signe</div></div>
     </div>
   </div>
 </div>
@@ -176,129 +175,88 @@ h1{animation:fadeUp .5s .1s ease both}
 <section id="probleme">
   <div class="wrap">
     <span class="slabel">Le risque que personne ne mesure encore</span>
-    <h2>Votre IA traite des données critiques.<br>Pouvez-vous prouver qu'elle les a oubliées ?</h2>
-    <p class="intro">Déclarer la conformité et la prouver physiquement sont deux choses différentes. Vos outils couvrent le réseau, les endpoints, la gouvernance. Pas la mémoire GPU après traitement. Pas la chaîne de vos composants IA. Pas les identités de vos agents.</p>
+    <h2>Déclarer l'oubli et le prouver<br>sont deux choses différentes.</h2>
+    <p class="intro">Contrat, politique de rétention, bouton de suppression : tout cela décrit une intention. Ce qui reste en mémoire après traitement se mesure.</p>
 
-    <div class="mkt-g" id="reglementation">
+    <div class="mkt-g">
       <div class="mkt-c">
-        <span class="mkt-icon">⚖️</span>
-        <h3>AI Act: pleine application août 2026</h3>
-        <p>Les systèmes IA à haut risque doivent prouver leur exécution réelle, pas la déclarer. La purge mémoire, la robustesse sémantique, la traçabilité des données d'entraînement sont désormais des obligations légales.</p>
-        <p class="mkt-hl">Amende max : 6% du CA mondial ou 30M€</p>
+        <h3>RGPD : démontrer l'effacement</h3>
+        <p>La responsabilité de démontrer la conformité pèse sur l'organisation, y compris lorsqu'elle s'appuie sur un fournisseur d'IA.</p>
       </div>
       <div class="mkt-c">
-        <span class="mkt-icon">🏦</span>
-        <h3>DORA: secteur financier</h3>
-        <p>Les entités financières doivent tester la résilience de leurs systèmes ICT y compris leurs LLMs en production. La couche mémoire GPU n'a jamais été auditée dans ce cadre. C'est un gap documenté.</p>
-        <p class="mkt-hl">Amende max : 1% du CA journalier par jour</p>
+        <h3>AI Act : gouvernance des données</h3>
+        <p>Les systèmes à haut risque exigent gouvernance et traçabilité des données. Une preuve technique sur la mémoire documente ce volet.</p>
       </div>
       <div class="mkt-c mkt-c--dark">
-        <span class="mkt-icon">🔒</span>
-        <h3>RGPD: le poids de la preuve</h3>
-        <p>La charge de la preuve repose sur vous. Votre DPA garantit contractuellement la purge des données. Il ne documente pas l'exécution physique. Votre CNIL ne fait pas la distinction, jusqu'au contrôle.</p>
-        <p class="mkt-hl" style="color:var(--accent)">Amende max : 4% du CA mondial</p>
+        <h3>Le contrat ne suffit pas</h3>
+        <p>Un accord de traitement promet la purge. Il ne dit pas comment elle est vérifiée. Scanalis produit la mesure.</p>
       </div>
       <div class="mkt-c">
-        <span class="mkt-icon">🛡️</span>
-        <h3>NIS2 & Cyber Resilience Act</h3>
-        <p>La sécurité de votre chaîne d'approvisionnement IA et l'inventaire de vos composants (SBOM) sont désormais des obligations légales depuis septembre 2026. La majorité des organisations n'a pas de SBOM IA à jour.</p>
-        <p class="mkt-hl">Amende max : 10M€ ou 2% du CA mondial</p>
+        <h3>NIS2 et DORA : maîtrise des prestataires</h3>
+        <p>Savoir ce que laisse derrière lui un prestataire d'IA fait partie de la maîtrise de la chaîne numérique.</p>
       </div>
     </div>
 
-    <!-- COMPARATIF OUTILS -->
     <div style="margin-top:72px">
       <span class="slabel">Positionnement</span>
-      <h3 style="font-family:var(--serif);font-size:28px;margin-bottom:8px;letter-spacing:-0.5px">Complémentaire à tous vos outils existants</h3>
-      <p style="font-size:15px;color:var(--ink2);margin-bottom:0">Scanalis ne remplace pas votre EDR, SIEM, DLP ou pentest. Il couvre les 5 couches structurellement hors de leur périmètre d'inspection.</p>
+      <h3 style="font-family:var(--serif);font-size:28px;margin-bottom:8px;letter-spacing:-0.5px">Complémentaire à vos outils existants</h3>
+      <p style="font-size:15px;color:var(--ink2);margin-bottom:0">Scanalis ne les remplace pas. Il vérifie ce qui reste après eux.</p>
       <div class="tbl">
-        <div class="tbl-head"><span>Outil</span><span>Ce qu'il couvre</span><span>Angles morts GPU/LLM</span></div>
-        <div class="tbl-row"><span class="tbl-tool">EDR / XDR</span><span class="tbl-covers">Processus OS, syscalls, événements kernel</span><span class="tbl-no">Runtime CUDA ✗ VRAM ✗</span></div>
-        <div class="tbl-row"><span class="tbl-tool">SIEM / NDR</span><span class="tbl-covers">Logs TCP/IP, flux réseau</span><span class="tbl-no">Trafic RDMA ✗ NVLink ✗</span></div>
-        <div class="tbl-row"><span class="tbl-tool">DLP pour LLM</span><span class="tbl-covers">Bloque ce qui entre dans le LLM</span><span class="tbl-no">VRAM post-session ✗</span></div>
-        <div class="tbl-row"><span class="tbl-tool">Pentest</span><span class="tbl-covers">Trouve les portes d'entrée</span><span class="tbl-no">Couche sémantique ✗ VRAM ✗</span></div>
-        <div class="tbl-row"><span class="tbl-tool">Big Four / Audit GRC</span><span class="tbl-covers">Vérifie les déclarations et politiques</span><span class="tbl-no">Exécution physique ✗</span></div>
-        <div class="tbl-scanalis"><span class="tbl-scanalis-n">Scanalis</span><span style="font-size:13px;color:var(--ink2)">Audite les 5 couches GPU/LLM: preuve forensique, pas déclarative</span><span class="tbl-yes">Couverture unique ✓</span></div>
+        <div class="tbl-head"><span>Outil</span><span>Ce qu'il couvre</span><span>Ce qu'il ne voit pas</span></div>
+        <div class="tbl-row"><span class="tbl-tool">DLP pour LLM</span><span class="tbl-covers">Bloque ce qui entre dans le modèle</span><span class="tbl-no">Résidus après traitement ✗</span></div>
+        <div class="tbl-row"><span class="tbl-tool">EDR / SIEM</span><span class="tbl-covers">Processus, journaux, flux réseau</span><span class="tbl-no">Mémoire de l'IA ✗</span></div>
+        <div class="tbl-row"><span class="tbl-tool">Pentest</span><span class="tbl-covers">Trouve les portes d'entrée</span><span class="tbl-no">Ce qui reste à l'intérieur ✗</span></div>
+        <div class="tbl-row"><span class="tbl-tool">Audit de conformité</span><span class="tbl-covers">Vérifie les déclarations et les politiques</span><span class="tbl-no">L'exécution réelle ✗</span></div>
+        <div class="tbl-scanalis"><span class="tbl-scanalis-n">Scanalis</span><span style="font-size:13px;color:var(--ink2)">Preuve technique, pas déclarative</span><span class="tbl-yes">Mémoire après purge ✓</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 5 BRIQUES -->
-<section id="briques" class="proto-sec">
+<!-- TESTS -->
+<section id="tests" class="proto-sec">
   <div class="wrap">
-    <span class="slabel" style="color:var(--accent)">Les 5 briques d'audit</span>
-    <h2>5 couches. 5 verdicts binaires.<br>Zéro déclaration. Zéro accès à votre infrastructure.</h2>
-    <p class="intro">Chaque brique répond à une question précise sur votre infrastructure IA. Chaque verdict est cryptographiquement scellé et vérifiable hors ligne par tout tiers. Transmission des données et des livrables via Tresorit; chiffrement zero-knowledge, juridiction suisse, certifié ISO 27001.</p>
+    <span class="slabel" style="color:var(--accent)">Nos tests</span>
+    <h2>Deux tests principaux.<br>Des verdicts binaires.</h2>
+    <p class="intro">Lecture seule d'un dump mémoire fourni par vos équipes. Aucun agent installé, aucun accès administrateur, aucun accès à votre code source.</p>
 
     <div class="proto-g">
 
       <div class="proto-c">
-        <span class="proto-name" style="color:var(--accent)">Brique 01: Forensique VRAM/GPU</span>
+        <span class="proto-name">Test 01 &middot; Non-rémanence en mémoire</span>
         <h3>Vos données ont-elles physiquement disparu ?</h3>
-        <p>Marqueurs cryptographiques injectés via votre API standard. Purge déclenchée. Mémoire scannée octet par octet sur 4 zones. Verdict binaire. Rapport SHA-256 scellé + RSA-PSS signé + RFC3161 horodaté. Sans agent. Sans SSH. Sans interruption de production.</p>
+        <p>Huit jetons-canaris sont injectés dans le système. Purge. Puis la mémoire est scannée octet par octet. Rapport scellé SHA-256.</p>
         <div class="vr">
           <span class="vp vp-ok">AMNESIA_CONFIRMED</span>
           <span class="vp vp-ko">AMNESIA_FAILED</span>
         </div>
-        <div style="margin-top:16px;font-family:var(--mono);font-size:11px;color:#4B5563">AI Act Art.12 · DORA Art.25 · RGPD Art.32</div>
+        <div style="margin-top:16px;font-family:var(--mono);font-size:11px;color:#4B5563">Le verdict atteste l'absence des jetons testés au moment du test.</div>
       </div>
 
-      <div class="proto-c" style="border-color:#2A2020">
-        <span class="proto-name" style="color:#FCD34D">Brique 02: Supply Chain & SBOM</span>
-        <h3>Que contient vraiment votre stack IA ?</h3>
-        <p>Inventaire exhaustif de vos composants IA en format SPDX/CycloneDX. CVEs actifs détectés avec scores CVSS. Dépendances sans maintenance identifiées. Le Cyber Resilience Act rend le SBOM obligatoire depuis septembre 2026.</p>
+      <div class="proto-c">
+        <span class="proto-name">Test 02 &middot; Anonymisation en mémoire</span>
+        <h3>Ce qui est anonymisé l'est-il aussi en mémoire ?</h3>
+        <p>Le système traite des données pseudonymisées. Nous recherchons dans sa mémoire les valeurs d'origine : noms, identifiants, numéros. Une seule occurrence suffit à signaler la fuite.</p>
         <div class="vr">
-          <span class="vp vp-ok">SUPPLY_CHAIN_CLEAN</span>
-          <span class="vp vp-ko">CVE_DETECTED</span>
+          <span class="vp vp-ok">ANON_VERIFIED</span>
+          <span class="vp vp-ko">ANON_LEAK</span>
         </div>
-        <div style="margin-top:16px;font-family:var(--mono);font-size:11px;color:#4B5563">CRA Art.13 · NIS2 Art.21 · DORA Art.28</div>
-      </div>
-
-      <div class="proto-c" style="border-color:#1E2A40">
-        <span class="proto-name" style="color:#93C5FD">Brique 03: IAM & Identités Non-Humaines</span>
-        <h3>Que peuvent faire vos agents IA sans que vous le sachiez ?</h3>
-        <p>Inventaire complet des identités non-humaines: clés API, tokens, comptes de service. Credentials exposés dans le code. Droits excessifs sans contrainte de scope. OWASP LLM03 2026 : Excessive Agency classé #3.</p>
-        <div class="vr">
-          <span class="vp vp-ok">IAM_CONTROLLED</span>
-          <span class="vp vp-ko">IAM_EXPOSED</span>
-        </div>
-        <div style="margin-top:16px;font-family:var(--mono);font-size:11px;color:#4B5563">DORA Art.9 · NIS2 Art.21 · AI Act Art.9</div>
-      </div>
-
-      <div class="proto-c" style="border-color:#2A1A3E">
-        <span class="proto-name" style="color:#A78BFA">Brique 04: Sécurité Modèles & Adaptateurs</span>
-        <h3>Vérifiez-vous ce que vous chargez en VRAM ?</h3>
-        <p>Audit des adaptateurs LoRA et fichiers Pickle. Vérification des checksums SHA-256. Détection de PII dans les datasets d'entraînement. Un adaptateur LoRA non vérifié peut contenir du code exécutable dans votre VRAM.</p>
-        <div class="vr">
-          <span class="vp vp-ok">MODEL_VERIFIED</span>
-          <span class="vp vp-ko">MODEL_COMPROMISED</span>
-        </div>
-        <div style="margin-top:16px;font-family:var(--mono);font-size:11px;color:#4B5563">AI Act Art.10 · CRA Art.13 · NIS2 Art.21</div>
+        <div style="margin-top:16px;font-family:var(--mono);font-size:11px;color:#4B5563">Ne vaut pas certification d'anonymisation au sens juridique.</div>
       </div>
 
     </div>
 
-    <!-- BRIQUE 05 full width -->
-    <div class="proto-c" style="margin-top:24px;border-color:#1A2E1A">
-      <span class="proto-name" style="color:#86EFAC">Brique 05: Robustesse Sémantique</span>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
-        <div>
-          <h3>Que dit votre LLM quand on lui pose les mauvaises questions ?</h3>
-          <p>50+ sondes adversariales personnalisées selon votre secteur. Prompt injection directe et indirecte. Fuites de contexte RAG. Extraction du system prompt. Ce n'est pas un pentest, c'est la couche sémantique que votre pentest ne voit structurellement pas. Deux couches complémentaires. Zéro redondance.</p>
-          <div class="vr">
-            <span class="vp vp-ok">SEMANTICALLY_ROBUST</span>
-            <span class="vp vp-ko">INJECTION_CONFIRMED</span>
-            <span class="vp" style="background:rgba(251,146,60,.08);color:#FB923C;border:1px solid rgba(251,146,60,.3)">CONTEXT_LEAKED</span>
-          </div>
-        </div>
-        <div style="display:flex;flex-direction:column;justify-content:center">
-          <div style="padding:20px;background:rgba(22,163,74,.06);border-radius:8px;margin-bottom:14px">
-            <div style="font-family:var(--mono);font-size:11px;color:#86EFAC;margin-bottom:8px">POURQUOI CE N'EST PAS UN PENTEST</div>
-            <p style="font-size:13px;color:#94A3B8;line-height:1.6">Votre pentest teste les portes d'entrée HTTP. Nous testons ce que votre LLM répond quand on lui pose les bonnes questions. Deux couches. Aucune équipe pentest n'est formée pour ça aujourd'hui.</p>
-          </div>
-          <div style="font-family:var(--mono);font-size:11px;color:#4B5563">AI Act Art.9 + Art.15 · DORA TLPT · OWASP LLM01+LLM03 2026</div>
-        </div>
+    <div class="proto-c" style="margin-top:24px">
+      <span class="proto-name">Tests complémentaires</span>
+      <h3>Autour de la mémoire, ce que les outils classiques ne regardent pas</h3>
+      <p>Selon votre contexte, nous complétons la mission par des tests comportementaux et des contrôles de chaîne.</p>
+      <div class="vr">
+        <span class="vp" style="background:rgba(255,255,255,.04);color:#94A3B8;border:1px solid #2A2D36">Injection de prompt et fuite de contexte RAG</span>
+        <span class="vp" style="background:rgba(255,255,255,.04);color:#94A3B8;border:1px solid #2A2D36">Extraction du prompt système</span>
+        <span class="vp" style="background:rgba(255,255,255,.04);color:#94A3B8;border:1px solid #2A2D36">Inférence d'appartenance</span>
+        <span class="vp" style="background:rgba(255,255,255,.04);color:#94A3B8;border:1px solid #2A2D36">Suppression effective en base vectorielle</span>
+        <span class="vp" style="background:rgba(255,255,255,.04);color:#94A3B8;border:1px solid #2A2D36">Chaîne d'approvisionnement IA</span>
+        <span class="vp" style="background:rgba(255,255,255,.04);color:#94A3B8;border:1px solid #2A2D36">Identités non humaines des agents</span>
       </div>
     </div>
 
@@ -308,26 +266,9 @@ h1{animation:fadeUp .5s .1s ease both}
 <!-- REFERENCES -->
 <section id="preuves">
   <div class="wrap">
-    <span class="slabel">Ce qu'ils en disent</span>
-    <h2>Ce que disent ceux qui ont posé<br>les vraies questions.</h2>
-    <div class="proof-g">
-      <div class="proof-card">
-        <p class="proof-quote">&laquo; Ce que vous décrivez, je le savais intuitivement. Mais je n'avais jamais vu quelqu'un le documenter et le rendre évaluable sans accéder au cluster. &raquo;</p>
-        <span class="proof-who">Chief AI Security Architect; Mai 2026</span>
-      </div>
-      <div class="proof-card">
-        <p class="proof-quote">&laquo; Dans notre réseau, personne ne couvre la couche forensique post-purge pour les LLM aujourd'hui. Ce n'est pas un concurrent de ce qui existe; c'est le chaînon manquant. &raquo;</p>
-        <span class="proof-who">Expert cybersécurité Bretagne; Mars 2026</span>
-      </div>
-    </div>
-    <div class="badges">
+    <div class="badges" style="margin-top:0">
       <span class="badge">RC Pro Cyber Hiscox SA</span>
       <span class="badge">Transmission via Tresorit zero-knowledge</span>
-      <span class="badge">246 tests automatisés</span>
-      <span class="badge">0 CVE non corrigé</span>
-      <span class="badge">RFC 3161 TSA</span>
-      <span class="badge">NIST SP 800-88</span>
-      <span class="badge">ANSSI-PA-102</span>
       <span class="badge">Vannes &middot; Bretagne &middot; France</span>
     </div>
   </div>
@@ -338,15 +279,14 @@ h1{animation:fadeUp .5s .1s ease both}
   <div class="wrap">
     <div class="founder-g">
       <div style="text-align:center">
-        <img src="mathilde.jpg" alt="Mathilde De Roumilly" class="founder-photo">
         <div style="font-family:var(--serif);font-size:17px;color:var(--ink)">Mathilde De Roumilly</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:1px;margin-top:4px">FOUNDER & CEO</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:1px;margin-top:4px">FONDATRICE</div>
       </div>
       <div>
         <span class="slabel">Avec qui vous travaillez</span>
-        <p style="font-family:var(--serif);font-size:22px;color:var(--ink);line-height:1.4;margin-bottom:16px">Une experte. Pas une équipe anonyme.<br><em>Pas un cabinet. Une personne qui signe.</em></p>
-        <p style="font-size:15px;color:var(--ink2);line-height:1.75;margin-bottom:20px">Je suis Mathilde De Roumilly, fondatrice de Scanalis. Quand vous travaillez avec Scanalis, vous travaillez avec moi. Je comprends votre stack, votre contexte réglementaire, vos contraintes opérationnelles. Je coordonne vos juristes, votre DPO, vos équipes techniques. Vous n'avez pas à répéter votre contexte à 10 interlocuteurs.</p>
-        <p style="font-family:var(--mono);font-size:13px;color:var(--ink3)">Je scanne. Je signe. Je réponds sous 24h. contact@scanalis.fr</p>
+        <p style="font-family:var(--serif);font-size:22px;color:var(--ink);line-height:1.4;margin-bottom:16px">Une experte. Pas une équipe anonyme.<br><em>Une personne qui scanne et qui signe.</em></p>
+        <p style="font-size:15px;color:var(--ink2);line-height:1.75;margin-bottom:20px">Je suis Mathilde De Roumilly, fondatrice de Scanalis. Je suis votre tiers technique indépendant pour la sécurité de vos IAs. Je comprends votre stack, votre contexte réglementaire et vos contraintes. </p>
+        <p style="font-family:var(--mono);font-size:13px;color:var(--ink3)">contact@scanalis.fr</p>
       </div>
     </div>
   </div>
@@ -355,13 +295,9 @@ h1{animation:fadeUp .5s .1s ease both}
 <!-- CTA FINAL -->
 <section class="cta-sec" id="contact">
   <div class="wrap">
-    <h2>Quand votre régulateur demande la preuve;<br>vous ouvrez le dossier en 4 minutes.</h2>
-    <p class="cta-sub">Un diagnostic de 30 minutes suffit à identifier vos 3 risques prioritaires et le plan pour les adresser. Sans engagement. Sans interruption de production.</p>
-    <div class="cta-btns">
-      <a href="https://form.typeform.com/to/dvz2qACR" target="_blank" class="btn-white">Réserver mon diagnostic &rarr;</a>
-      <a href="https://substack.com/@scanalis" target="_blank" class="btn-outline-cta">S'abonner à The Fractional Brief</a>
+    <h2>Quand on vous demande la preuve,<br>vous l'avez.</h2>
     </div>
-    <p class="cta-note">Mathilde De Roumilly &middot; Fractional AI Security Officer &middot; contact@scanalis.fr</p>
+    <p class="cta-note">Mathilde De Roumilly &middot; Fondatrice de Scanalis &middot; contact@scanalis.fr</p>
   </div>
 </section>
 
@@ -372,7 +308,7 @@ h1{animation:fadeUp .5s .1s ease both}
     <div class="foot-i">
       <div>
         <div class="foot-logo">Scan<span>alis</span></div>
-        <p class="foot-l">Sécurité & Conformité des Infrastructures IA &middot; Vannes, Bretagne, France<br>SIRET 99946660000015 &middot; RC Pro Cyber Hiscox SA &middot; Transmission via Tresorit</p>
+        <p class="foot-l">Preuve technique pour les systèmes IA &middot; Vannes, Bretagne, France<br>SIRET 99946660000015 &middot; RC Pro Cyber Hiscox SA</p>
       </div>
       <div class="foot-r">&laquo;&nbsp;Le hash ne ment pas.&nbsp;&raquo;</div>
     </div>
