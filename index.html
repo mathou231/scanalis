@@ -123,6 +123,98 @@ h1{animation:fadeUp .5s .1s ease both}
 .hero-btns{animation:fadeUp .5s .3s ease both}
 .verdicts{animation:fadeUp .5s .4s ease both}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://scanalis.fr/#org",
+   "name": "Scanalis",
+   "url": "https://scanalis.fr",
+   "description": "Scanalis vérifie dans la mémoire des systèmes d'IA que les données ont réellement disparu et que ce qui devait être anonymisé l'est. Verdict binaire, rapport scellé SHA-256.",
+   "email": "contact@scanalis.fr",
+   "taxID": "99946660000015",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Vannes",
+    "addressRegion": "Bretagne",
+    "addressCountry": "FR"
+   },
+   "founder": {
+    "@id": "https://scanalis.fr/#mathilde"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://scanalis.fr/#mathilde",
+   "name": "Mathilde De Roumilly",
+   "jobTitle": "Fondatrice",
+   "worksFor": {
+    "@id": "https://scanalis.fr/#org"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/mathilde-de-roumilly/",
+    "https://www.youtube.com/@mathildederoumilly"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Et si votre fournisseur d'IA n'avait rien effacé ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Vous le découvririez trop tard : lors d'un incident, d'un contrôle ou de la question d'un client. Le contrat promet la purge, il ne la mesure pas. Le test injecte des marqueurs, déclenche la purge, puis analyse une capture de la mémoire réalisée par vos équipes. Si les marqueurs sont retrouvés, la purge n'est pas effective."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Votre DLP vous protège-t-il vraiment ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un DLP surveille ce qui entre et sort. Il ne dit rien de ce qui reste à l'intérieur. Un système peut avoir un excellent DLP et conserver des résidus en mémoire. Les deux contrôles se complètent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Que montrerez-vous quand on vous demandera la preuve ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un rapport, pas une déclaration. Il contient le système testé et sa version, la date, la méthode, l'empreinte SHA-256 de la capture, la version de l'outil, le verdict (AMNESIA_CONFIRMED ou AMNESIA_FAILED) et ses limites. Il est scellé en SHA-256 et signé nominalement."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Un verdict favorable veut-il dire que vous êtes à l'abri ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non, et nous le disons. Le verdict établit la présence ou l'absence des marqueurs testés dans la zone capturée, à l'instant de la capture. Il ne garantit pas l'absence de toute donnée ailleurs ou à un autre moment. Ce n'est pas une certification. Une preuve honnête vaut mieux qu'une assurance vide."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il ouvrir vos systèmes à un tiers ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Votre équipe réalise la capture avec ses propres outils et transmet le fichier. L'analyse est en lecture seule : aucun agent installé, aucun accès à votre infrastructure ni à votre code source. Personne n'entre chez vous."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vos données anonymisées le sont-elles vraiment ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le test cherche vos données d'origine dans la mémoire, après pseudonymisation. Si elles apparaissent en clair, le verdict est ANON_LEAK ; sinon ANON_VERIFIED. Ce n'est pas une certification juridique d'anonymisation."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 </head>
 <body>
 
@@ -135,6 +227,7 @@ h1{animation:fadeUp .5s .1s ease both}
         <li><a href="#tests">Nos tests</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+      <a href="mailto:contact@scanalis.fr" class="nav-cta">Nous écrire</a>
     </div>
   </div>
 </nav>
@@ -241,7 +334,7 @@ h1{animation:fadeUp .5s .1s ease both}
           <span class="vp vp-ok">ANON_VERIFIED</span>
           <span class="vp vp-ko">ANON_LEAK</span>
         </div>
-        <div style="margin-top:16px;font-family:var(--mono);font-size:11px;color:#4B5563">Ne vaut pas certification d'anonymisation au sens juridique.</div>
+        <div style="margin-top:16px;font-family:var(--mono);font-size:11px;color:#4B5563">Ne vaut pas une certification d'anonymisation au sens juridique.</div>
       </div>
 
     </div>
@@ -274,6 +367,40 @@ h1{animation:fadeUp .5s .1s ease both}
   </div>
 </section>
 
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <span class="slabel">Questions fréquentes</span>
+    <h2>Les questions que l'on se pose<br>trop tard.</h2>
+    <div class="mkt-g">
+      <div class="mkt-c">
+        <h3>Et si votre fournisseur d'IA n'avait rien effacé ?</h3>
+        <p>Vous le découvririez trop tard : lors d'un incident, d'un contrôle ou de la question d'un client. Le contrat promet la purge, il ne la mesure pas. Le test injecte des marqueurs, déclenche la purge, puis analyse une capture de la mémoire réalisée par vos équipes. Si les marqueurs sont retrouvés, la purge n'est pas effective.</p>
+      </div>
+      <div class="mkt-c">
+        <h3>Votre DLP vous protège-t-il vraiment ?</h3>
+        <p>Un DLP surveille ce qui entre et sort. Il ne dit rien de ce qui reste à l'intérieur. Un système peut avoir un excellent DLP et conserver des résidus en mémoire. Les deux contrôles se complètent.</p>
+      </div>
+      <div class="mkt-c">
+        <h3>Que montrerez-vous quand on vous demandera la preuve ?</h3>
+        <p>Un rapport, pas une déclaration. Il contient le système testé et sa version, la date, la méthode, l'empreinte SHA-256 de la capture, la version de l'outil, le verdict (AMNESIA_CONFIRMED ou AMNESIA_FAILED) et ses limites. Il est scellé en SHA-256 et signé nominalement.</p>
+      </div>
+      <div class="mkt-c">
+        <h3>Un verdict favorable veut-il dire que vous êtes à l'abri ?</h3>
+        <p>Non, et nous le disons. Le verdict établit la présence ou l'absence des marqueurs testés dans la zone capturée, à l'instant de la capture. Il ne garantit pas l'absence de toute donnée ailleurs ou à un autre moment. Ce n'est pas une certification. Une preuve honnête vaut mieux qu'une assurance vide.</p>
+      </div>
+      <div class="mkt-c">
+        <h3>Faut-il ouvrir vos systèmes à un tiers ?</h3>
+        <p>Non. Votre équipe réalise la capture avec ses propres outils et transmet le fichier. L'analyse est en lecture seule : aucun agent installé, aucun accès à votre infrastructure ni à votre code source. Personne n'entre chez vous.</p>
+      </div>
+      <div class="mkt-c">
+        <h3>Vos données anonymisées le sont-elles vraiment ?</h3>
+        <p>Le test cherche vos données d'origine dans la mémoire, après pseudonymisation. Si elles apparaissent en clair, le verdict est ANON_LEAK ; sinon ANON_VERIFIED. Ce n'est pas une certification juridique d'anonymisation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FONDATRICE -->
 <section style="padding:72px 0;border-top:1px solid var(--border)">
   <div class="wrap">
@@ -285,8 +412,8 @@ h1{animation:fadeUp .5s .1s ease both}
       <div>
         <span class="slabel">Avec qui vous travaillez</span>
         <p style="font-family:var(--serif);font-size:22px;color:var(--ink);line-height:1.4;margin-bottom:16px">Une experte. Pas une équipe anonyme.<br><em>Une personne qui scanne et qui signe.</em></p>
-        <p style="font-size:15px;color:var(--ink2);line-height:1.75;margin-bottom:20px">Je suis Mathilde De Roumilly, fondatrice de Scanalis. Je suis votre tiers technique indépendant pour la sécurité de vos IAs. Je comprends votre stack, votre contexte réglementaire et vos contraintes. </p>
-        <p style="font-family:var(--mono);font-size:13px;color:var(--ink3)">contact@scanalis.fr</p>
+        <p style="font-size:15px;color:var(--ink2);line-height:1.75;margin-bottom:20px">Je suis Mathilde De Roumilly, fondatrice de Scanalis. Je comprends votre stack, votre contexte réglementaire et vos contraintes. Je suis votre tiers de confiance technique pour votre sécurité IA.</p>
+        <p style="font-family:var(--mono);font-size:13px;color:var(--ink3)">contact@scanalis.fr &middot; <a href="https://www.linkedin.com/in/mathilde-de-roumilly/" target="_blank" rel="noopener" style="color:inherit">LinkedIn</a> &middot; <a href="https://www.youtube.com/@mathildederoumilly" target="_blank" rel="noopener" style="color:inherit">YouTube</a></p>
       </div>
     </div>
   </div>
@@ -296,6 +423,10 @@ h1{animation:fadeUp .5s .1s ease both}
 <section class="cta-sec" id="contact">
   <div class="wrap">
     <h2>Quand on vous demande la preuve,<br>vous l'avez.</h2>
+    <p class="cta-sub">Un client, un auditeur ou un régulateur peut vous la demander demain. Écrivez-nous pour savoir ce qu'il est possible de mesurer chez vous.</p>
+    <div class="cta-btns">
+      <a href="mailto:contact@scanalis.fr" class="btn-white">Écrire à Scanalis &rarr;</a>
+      <a href="https://www.linkedin.com/in/mathilde-de-roumilly/" target="_blank" rel="noopener" class="btn-outline-cta">Mathilde sur LinkedIn</a>
     </div>
     <p class="cta-note">Mathilde De Roumilly &middot; Fondatrice de Scanalis &middot; contact@scanalis.fr</p>
   </div>
