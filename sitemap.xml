@@ -13,25 +13,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://scanalis.fr/blog/anonymisation-memoire-valeurs-origine.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://scanalis.fr/blog/paname-et-scanalis-complementarite.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://scanalis.fr/blog/quand-exiger-preuve-effacement-ia.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scanalis.fr/blog/protocole-canary-definition.html</loc>
+    <loc>https://scanalis.fr/blog/non-remanence-donnees-definition.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -43,13 +31,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://scanalis.fr/blog/quand-exiger-preuve-effacement-ia.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://scanalis.fr/blog/fin-de-contrat-fournisseur-ia.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://scanalis.fr/blog/protocole-canary-definition.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://scanalis.fr/blog/alternatives-attestation-effacement-ia.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scanalis.fr/blog/anonymisation-memoire-valeurs-origine.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
