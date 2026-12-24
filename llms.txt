@@ -16,6 +16,11 @@
 - Qu'est-ce que le Protocole Canary ?
 - Les données anonymisées le sont-elles aussi en mémoire ?
 
+## Articles
+
+- [Qu'est-ce que le Protocole Canary ? La méthode pour prouver qu'une IA a effacé vos données](https://scanalis.fr/blog/protocole-canary-definition.html) : Le Protocole Canary injecte huit jetons-canaris dans un système d'IA, déclenche une purge, puis scanne la mémoire capturée. Verdict binaire, rapport scellé SHA-256.
+- [Fin de contrat avec un fournisseur d'IA : comment vérifier l'effacement de vos données](https://scanalis.fr/blog/fin-de-contrat-fournisseur-ia.html) : Une attestation dit ce que le fournisseur affirme. Un test de non-rémanence mesure ce qui reste en mémoire après la purge. Méthode, limites et clauses à prévoir.
+
 ## Méthode et limites
 
 - Intervention non intrusive : le client réalise la capture mémoire, aucun agent installé, aucun accès à l'infrastructure ni au code source.
