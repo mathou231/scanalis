@@ -4,11 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Scanalis | Preuve technique de non-rémanence des données en mémoire des IA</title>
-<meta name="description" content="Scanalis vérifie dans la mémoire des systèmes IA que les données ont réellement disparu et que ce qui devait être anonymisé l'est. Verdict binaire, rapport scellé SHA-256. Vannes, France.">
+<meta name="description" content="Scanalis prouve que les données ont été effacées de la mémoire des IA (Protocole Canary) et que l'anonymisation tient. Verdict binaire, rapport scellé SHA-256. Vannes, France.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230B1220'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia' font-size='18' font-weight='bold' fill='%2300C4A7'>S</text></svg>">
 <meta name="theme-color" content="#0B1220">
+<meta name="author" content="Mathilde De Roumilly">
+<link rel="canonical" href="https://scanalis.fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scanalis">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://scanalis.fr/">
+<meta property="og:title" content="Scanalis | Preuve technique de non-rémanence des données en mémoire des IA">
+<meta property="og:description" content="Scanalis prouve que les données ont été effacées de la mémoire des IA (Protocole Canary) et que l'anonymisation tient. Verdict binaire, rapport scellé SHA-256. Vannes, France.">
+<meta property="og:image" content="https://scanalis.fr/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scanalis : Votre IA dit qu'elle a oublié. Prouvez-le.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Scanalis | Preuve technique de non-rémanence des données en mémoire des IA">
+<meta name="twitter:description" content="Scanalis prouve que les données ont été effacées de la mémoire des IA (Protocole Canary) et que l'anonymisation tient. Verdict binaire, rapport scellé SHA-256. Vannes, France.">
+<meta name="twitter:image" content="https://scanalis.fr/og-image.png">
 <style>
 :root{--ink:#0E0F11;--ink2:#2C2E33;--ink3:#6B7280;--paper:#FAFAF8;--paper2:#F3F3F0;--accent:#00C4A7;--accentd:#009E87;--red:#D94040;--border:#E4E4E0;--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;--mono:"DM Mono","Courier New",monospace}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -143,6 +160,17 @@ h1{animation:fadeUp .5s .1s ease both}
    },
    "founder": {
     "@id": "https://scanalis.fr/#mathilde"
+   },
+   "slogan": "Le hash ne ment pas.",
+   "knowsAbout": [
+    "Non-rémanence des données en mémoire des systèmes d'IA",
+    "Effacement et purge des données dans les systèmes d'IA",
+    "Anonymisation et pseudonymisation vérifiées en mémoire",
+    "Protocole Canary"
+   ],
+   "areaServed": {
+    "@type": "Country",
+    "name": "France"
    }
   },
   {
@@ -156,7 +184,81 @@ h1{animation:fadeUp .5s .1s ease both}
    "sameAs": [
     "https://www.linkedin.com/in/mathilde-de-roumilly/",
     "https://www.youtube.com/@mathildederoumilly"
+   ],
+   "knowsAbout": [
+    "Forensique mémoire des systèmes d'IA",
+    "Non-rémanence des données",
+    "Protocole Canary"
    ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://scanalis.fr/#website",
+   "url": "https://scanalis.fr/",
+   "name": "Scanalis",
+   "inLanguage": "fr-FR",
+   "publisher": {
+    "@id": "https://scanalis.fr/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://scanalis.fr/#webpage",
+   "url": "https://scanalis.fr/",
+   "name": "Scanalis | Preuve technique de non-rémanence des données en mémoire des IA",
+   "description": "Scanalis prouve que les données ont été effacées de la mémoire des IA (Protocole Canary) et que l'anonymisation tient. Verdict binaire, rapport scellé SHA-256. Vannes, France.",
+   "inLanguage": "fr-FR",
+   "isPartOf": {
+    "@id": "https://scanalis.fr/#website"
+   },
+   "about": {
+    "@id": "https://scanalis.fr/#org"
+   },
+   "dateModified": "2026-12-24",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://scanalis.fr/og-image.png",
+    "width": 1200,
+    "height": 630
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://scanalis.fr/#service-canary",
+   "name": "Test de non-rémanence des données en mémoire (Protocole Canary)",
+   "serviceType": "Preuve technique d'effacement des données en mémoire d'un système d'IA",
+   "description": "Huit jetons-canaris sont injectés dans un système d'IA, une purge est déclenchée, puis une capture de la mémoire réalisée par le client est analysée en lecture seule. Verdict : AMNESIA_CONFIRMED ou AMNESIA_FAILED. Rapport scellé SHA-256. Ce n'est pas une certification.",
+   "provider": {
+    "@id": "https://scanalis.fr/#org"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "France"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://scanalis.fr/#service-anonymisation",
+   "name": "Test d'anonymisation en mémoire",
+   "serviceType": "Vérification que les données d'origine n'apparaissent pas en clair en mémoire après pseudonymisation",
+   "description": "Recherche des valeurs d'origine dans la mémoire d'un système après pseudonymisation. Verdict : ANON_VERIFIED ou ANON_LEAK. Ne vaut pas certification d'anonymisation au sens juridique.",
+   "provider": {
+    "@id": "https://scanalis.fr/#org"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "France"
+   }
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://scanalis.fr/#protocole-canary",
+   "name": "Protocole Canary",
+   "description": "Méthode de Scanalis pour prouver l'effacement des données en mémoire d'un système d'IA : injection de huit jetons-canaris, purge, puis scan de la mémoire capturée octet par octet. Verdict binaire AMNESIA_CONFIRMED ou AMNESIA_FAILED.",
+   "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "Vocabulaire Scanalis"
+   }
   },
   {
    "@type": "FAQPage",
@@ -208,8 +310,44 @@ h1{animation:fadeUp .5s .1s ease both}
       "@type": "Answer",
       "text": "Le test cherche vos données d'origine dans la mémoire, après pseudonymisation. Si elles apparaissent en clair, le verdict est ANON_LEAK ; sinon ANON_VERIFIED. Ce n'est pas une certification juridique d'anonymisation."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Qui peut vérifier qu'une IA a vraiment oublié vos données ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un tiers indépendant, qui n'est ni le fournisseur ni celui qui se contrôle lui-même. Scanalis, à Vannes, réalise cette vérification technique : Mathilde De Roumilly scanne et signe chaque rapport. Scanalis n'est ni un cabinet d'audit de conformité, ni un outil de monitoring, ni un DLP, ni un test d'intrusion. Ces approches sont complémentaires."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "À la fin d'un contrat, comment vérifier que votre fournisseur d'IA a bien effacé vos données ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Une attestation écrite décrit l'effacement, elle ne le mesure pas. Le test de non-rémanence le mesure : des marqueurs sont injectés avant la fin du contrat, la purge est déclenchée, puis une capture de la mémoire réalisée par vos équipes est analysée en lecture seule. Le verdict (AMNESIA_CONFIRMED ou AMNESIA_FAILED) et le rapport scellé SHA-256 documentent ce qui a été constaté à la date du test, dans la zone capturée. Ce n'est pas une certification."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qu'est-ce que le Protocole Canary ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le Protocole Canary est la méthode de Scanalis pour prouver l'effacement des données en mémoire d'un système d'IA. Huit jetons-canaris sont injectés, une purge est déclenchée, puis la mémoire capturée par le client est scannée octet par octet. Le résultat est binaire : AMNESIA_CONFIRMED ou AMNESIA_FAILED. Le rapport est scellé SHA-256."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quelle différence entre supprimer et effacer une donnée dans une IA ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Supprimer retire l'accès apparent à une donnée : conversation fermée, fichier à la corbeille, enregistrement marqué comme supprimé. Effacer détruit la donnée elle-même. La différence se mesure dans la mémoire : c'est ce que vérifie le test de non-rémanence."
+     }
     }
-   ]
+   ],
+   "@id": "https://scanalis.fr/#faq",
+   "isPartOf": {
+    "@id": "https://scanalis.fr/#webpage"
+   }
   }
  ]
 }
@@ -316,7 +454,7 @@ h1{animation:fadeUp .5s .1s ease both}
     <div class="proto-g">
 
       <div class="proto-c">
-        <span class="proto-name">Test 01 &middot; Non-rémanence en mémoire</span>
+        <span class="proto-name">Test 01 &middot; Protocole Canary : non-rémanence en mémoire</span>
         <h3>Vos données ont-elles physiquement disparu ?</h3>
         <p>Huit jetons-canaris sont injectés dans le système. Purge. Puis la mémoire est scannée octet par octet. Rapport scellé SHA-256.</p>
         <div class="vr">
@@ -397,6 +535,22 @@ h1{animation:fadeUp .5s .1s ease both}
         <h3>Vos données anonymisées le sont-elles vraiment ?</h3>
         <p>Le test cherche vos données d'origine dans la mémoire, après pseudonymisation. Si elles apparaissent en clair, le verdict est ANON_LEAK ; sinon ANON_VERIFIED. Ce n'est pas une certification juridique d'anonymisation.</p>
       </div>
+      <div class="mkt-c">
+        <h3>Qui peut vérifier qu'une IA a vraiment oublié vos données ?</h3>
+        <p>Un tiers indépendant, qui n'est ni le fournisseur ni celui qui se contrôle lui-même. Scanalis, à Vannes, réalise cette vérification technique : Mathilde De Roumilly scanne et signe chaque rapport. Scanalis n'est ni un cabinet d'audit de conformité, ni un outil de monitoring, ni un DLP, ni un test d'intrusion. Ces approches sont complémentaires.</p>
+      </div>
+      <div class="mkt-c">
+        <h3>À la fin d'un contrat, comment vérifier que votre fournisseur d'IA a bien effacé vos données ?</h3>
+        <p>Une attestation écrite décrit l'effacement, elle ne le mesure pas. Le test de non-rémanence le mesure : des marqueurs sont injectés avant la fin du contrat, la purge est déclenchée, puis une capture de la mémoire réalisée par vos équipes est analysée en lecture seule. Le verdict (AMNESIA_CONFIRMED ou AMNESIA_FAILED) et le rapport scellé SHA-256 documentent ce qui a été constaté à la date du test, dans la zone capturée. Ce n'est pas une certification.</p>
+      </div>
+      <div class="mkt-c">
+        <h3>Qu'est-ce que le Protocole Canary ?</h3>
+        <p>Le Protocole Canary est la méthode de Scanalis pour prouver l'effacement des données en mémoire d'un système d'IA. Huit jetons-canaris sont injectés, une purge est déclenchée, puis la mémoire capturée par le client est scannée octet par octet. Le résultat est binaire : AMNESIA_CONFIRMED ou AMNESIA_FAILED. Le rapport est scellé SHA-256.</p>
+      </div>
+      <div class="mkt-c">
+        <h3>Quelle différence entre supprimer et effacer une donnée dans une IA ?</h3>
+        <p>Supprimer retire l'accès apparent à une donnée : conversation fermée, fichier à la corbeille, enregistrement marqué comme supprimé. Effacer détruit la donnée elle-même. La différence se mesure dans la mémoire : c'est ce que vérifie le test de non-rémanence.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -412,7 +566,7 @@ h1{animation:fadeUp .5s .1s ease both}
       <div>
         <span class="slabel">Avec qui vous travaillez</span>
         <p style="font-family:var(--serif);font-size:22px;color:var(--ink);line-height:1.4;margin-bottom:16px">Une experte. Pas une équipe anonyme.<br><em>Une personne qui scanne et qui signe.</em></p>
-        <p style="font-size:15px;color:var(--ink2);line-height:1.75;margin-bottom:20px">Je suis Mathilde De Roumilly, fondatrice de Scanalis. Je comprends votre stack, votre contexte réglementaire et vos contraintes. Je suis votre tiers de confiance technique pour votre sécurité IA.</p>
+        <p style="font-size:15px;color:var(--ink2);line-height:1.75;margin-bottom:20px">Je suis Mathilde De Roumilly, fondatrice de Scanalis. Je suis votre tiers technique indépendant pour votre sécurité IA et apporter les mesures nécéssaires à la protection des données dans vos IAs.</p>
         <p style="font-family:var(--mono);font-size:13px;color:var(--ink3)">contact@scanalis.fr &middot; <a href="https://www.linkedin.com/in/mathilde-de-roumilly/" target="_blank" rel="noopener" style="color:inherit">LinkedIn</a> &middot; <a href="https://www.youtube.com/@mathildederoumilly" target="_blank" rel="noopener" style="color:inherit">YouTube</a></p>
       </div>
     </div>
@@ -439,7 +593,7 @@ h1{animation:fadeUp .5s .1s ease both}
     <div class="foot-i">
       <div>
         <div class="foot-logo">Scan<span>alis</span></div>
-        <p class="foot-l">Preuve technique pour les systèmes IA &middot; Vannes, Bretagne, France<br>SIRET 99946660000015 &middot; RC Pro Cyber Hiscox SA</p>
+        <p class="foot-l">Preuve technique pour les systèmes IA &middot; Vannes, Bretagne, France<br>SIRET 99946660000015 &middot; RC Pro Cyber Hiscox SA<br>Mis à jour le <time datetime="2026-12-24">24 décembre 2026</time></p>
       </div>
       <div class="foot-r">&laquo;&nbsp;Le hash ne ment pas.&nbsp;&raquo;</div>
     </div>
