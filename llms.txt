@@ -4,9 +4,17 @@
 
 ## Ce que fait Scanalis
 
-- Test de non-rémanence (Protocole Canary) : des marqueurs de test sont injectés dans un système d'IA, une purge est déclenchée, puis une capture de la mémoire réalisée par le client est analysée en lecture seule. Verdict : AMNESIA_CONFIRMED ou AMNESIA_FAILED.
+- Test de non-rémanence, ou preuve d'effacement en mémoire (Protocole Canary) : des marqueurs de test sont injectés dans un système d'IA, une purge est déclenchée, puis une capture de la mémoire réalisée par le client est analysée en lecture seule. Verdict : AMNESIA_CONFIRMED ou AMNESIA_FAILED.
 - Test d'anonymisation : recherche des données d'origine dans la mémoire après pseudonymisation. Verdict : ANON_VERIFIED ou ANON_LEAK.
 - Audit des agents IA et des identités non humaines.
+
+## Questions auxquelles ce site répond
+
+- Comment prouver qu'une IA a effacé les données en mémoire ?
+- Qui peut vérifier la non-rémanence des données d'un système d'IA ?
+- Comment vérifier, à la fin d'un contrat, qu'un fournisseur d'IA a bien effacé vos données ?
+- Qu'est-ce que le Protocole Canary ?
+- Les données anonymisées le sont-elles aussi en mémoire ?
 
 ## Méthode et limites
 
@@ -25,3 +33,4 @@ Le sujet concerne la démonstration de l'effacement des données (RGPD), la gouv
 - LinkedIn : https://www.linkedin.com/in/mathilde-de-roumilly/
 - YouTube : https://www.youtube.com/@mathildederoumilly
 - Site : https://scanalis.fr
+- Dernière mise à jour : 24 décembre 2026
