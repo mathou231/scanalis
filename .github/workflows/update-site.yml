@@ -1,0 +1,21 @@
+name: Mise à jour automatique du site
+on:
+  push:
+    paths:
+      - 'blog/*.html'
+      - '!blog/index.html'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build_site.py
+      - name: Enregistrer les changements
+        run: |
+          git config user.name "scanalis-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add sitemap.xml llms.txt blog/index.html
+          git diff --cached --quiet || (git commit -m "Mise à jour automatique : sitemap, llms.txt, liste des articles" && git push)
